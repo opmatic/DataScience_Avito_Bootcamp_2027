@@ -1,0 +1,10 @@
+﻿.venv/
+.idea/
+__pycache__/
+train.csv*
+test.csv*
+*.csv.gz
+sample_submission.csv
+submission.csv
+submission_baseline.csv
+submission_seeds.csv
